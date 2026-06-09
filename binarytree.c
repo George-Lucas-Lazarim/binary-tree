@@ -36,3 +36,21 @@ struct binaryTreeNode* addData (struct binaryTreeNode* root, int data) {
 
     return root;
 }
+
+void printTree (struct binaryTreeNode* root) {
+    struct queue* auxQueue = createQueue();
+    struct binaryTreeNode* auxPointer;
+
+    enqueue(auxQueue, root);
+
+    while (!isEmpty(auxQueue)) {
+        auxPointer = dequeue(auxQueue);
+
+        if (auxPointer->left != NULL) enqueue(auxQueue, auxPointer->left);
+        if (auxPointer->right != NULL) enqueue(auxQueue, auxPointer->right);
+
+        printf("%d -> ", auxPointer->data);
+    }
+
+    printf("NULL");
+}

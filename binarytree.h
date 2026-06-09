@@ -12,5 +12,6 @@ struct binaryTreeNode {
 };
 
 struct binaryTreeNode* addData (struct binaryTreeNode* root, int data);
+void printTree (struct binaryTreeNode* root);
 
 #endif
