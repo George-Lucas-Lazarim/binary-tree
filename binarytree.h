@@ -3,6 +3,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include "queue.h"
 
 struct binaryTreeNode {
     int data;
@@ -10,6 +11,6 @@ struct binaryTreeNode {
     struct binaryTreeNode* right;
 };
 
-struct binaryTreeNode* init
+struct binaryTreeNode* addData (struct binaryTreeNode* root, int data);
 
 #endif
